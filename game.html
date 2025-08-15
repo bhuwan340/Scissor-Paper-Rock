@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scissor,Paper and Rock</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+    <h1 class="heading">Scissor Paper Rock</h1>
+    
+    <div class="choices">
+        <div class="choice" id="scissor" >
+            <i class="fas fa-hand-scissors"></i>
+        </div>
+
+        <div class="choice" id="paper">
+            <i class="fas fa-hand"></i>
+        </div>
+
+        <div class="choice" id="rock">
+            <i class="fas fa-hand-fist"></i>
+        </div>
+    </div>
+
+    <div class="scoreboard">
+        <div class="score">
+            <p id="userscore">0</p>
+            <p>User</p>
+        </div>
+        <div class="score">
+            <p id="compscore">0</p>
+            <p>Comp</p>
+        </div>
+    </div>
+
+    <div class="msg-container">
+   <p class="msg">Play your move</p>
+    </div>
+
+
+<script src="game.js"> </script>
+</body>
+</html>
